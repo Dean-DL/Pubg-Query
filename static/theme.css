@@ -1,0 +1,277 @@
+/* Charcoal surfaces and warm accents, shared by every page and dialog. */
+:root{--bg:#252629;--surface:#191a1d;--ink:#f5f5f6;--muted:#bfc0c9;--line:#45464e;--lime:#f16a50;--green:#f16a50;--green-soft:#432a25;--radius:18px;font-family:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;font-size:16px;line-height:1.65}
+body{background-color:var(--bg);background-image:radial-gradient(ellipse 600px 480px at 90% 8%,#9e3a2420,transparent),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='44'%3E%3Cpath d='M0 0H100M0 22H100M0 44H100M25 0V22M75 0V22M0 22V44M50 22V44M100 22V44' fill='none' stroke='%23ffffff' stroke-opacity='.025'/%3E%3C/svg%3E");background-attachment:fixed}
+::selection{background:#a53c2b;color:#fff}
+.app-shell{display:flex;flex-direction:column;min-height:100dvh}
+.site-header{position:relative;z-index:20;background:#252629f5;border-bottom:1px solid #ffffff10;box-shadow:0 3px 16px #00000016}
+.header-inner{display:flex;align-items:center;gap:32px;max-width:1440px;min-height:86px;padding:14px 32px;margin:auto}
+.brand{display:flex;align-items:center;flex-shrink:0;gap:11px;font-size:23px;line-height:1.1;font-weight:750;letter-spacing:.4px}
+.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#cb3f25;color:#fff;font:italic 800 27px/1 "Segoe UI",sans-serif}
+.brand-sub{display:block;margin-top:6px;color:#c2c1c8;font-size:12px;line-height:1.4;font-weight:400;letter-spacing:1px}
+#navigation{display:flex;align-items:center;gap:5px}
+.nav-item{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 15px;border:1px solid transparent;border-radius:30px;background:transparent;color:#c6c5cc;font-size:15px;font-weight:550;white-space:nowrap}
+.nav-item svg{width:18px;height:18px}
+.nav-item.active{background:#432c28;color:#ffaf98;border-color:#774b40}
+.nav-item:hover:not(.active){background:#33343a;color:#fff}
+.nav-count{min-width:24px;padding:0 5px;border-radius:8px;background:#ffffff0c;color:inherit;font-size:12px;font-variant-numeric:tabular-nums;text-align:center}
+.header-actions{display:flex;align-items:center;gap:12px;margin-left:auto}
+.connection{display:inline-flex;align-items:center;white-space:nowrap;color:#c5c6cc;font-size:13px}
+.connection .live-dot{background:#80d2a4;box-shadow:none;margin-right:7px}
+.connection.error{color:#ffb2b5}
+.connection.error .live-dot{background:#ffb2b5}
+.admin-button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 17px;border:1px solid #a1402b;border-radius:28px;background:#b53520;color:#fff;font-size:14px;font-weight:600;white-space:nowrap}
+.admin-button:hover{background:#cf4329}
+.admin-button svg{width:17px;height:17px}
+.icon-button{color:#c3c3cd;border-radius:10px}
+.icon-button:hover{background:#44312c;color:#ffb69e;border-color:#996453}
+.main-shell{display:flex;flex-direction:column;flex:1;min-width:0;width:100%;margin:0;background:none}
+main{width:100%;max-width:1440px;flex:1;margin:0 auto;padding:42px 32px 32px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.page-heading{position:relative;display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:32px;padding:0;background:none;border:0;border-radius:0;overflow:visible}
+.page-heading::before,.page-heading::after{display:none}
+.page-heading h1{font-size:34px;font-weight:720;line-height:1.4;letter-spacing:.5px}
+.button{border-radius:26px;font-size:15px;min-height:46px;padding:10px 19px}
+.button.small{font-size:14px;min-height:42px}
+.button.primary{background:#c63c24;border-color:#dc5036;color:#fff;font-weight:650;box-shadow:none}
+.button.primary:hover{background:#dd4a30;border-color:#fa7c5f}
+.button.primary .spinner{border-color:#ffffff70;border-top-color:#fff}
+.text-button{font-size:14px;color:#ffb69f}
+.text-button:hover{color:#ffdacd}
+.overview-totals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:23px 10px;background:#191a1deb;border:1px solid #414249;border-radius:18px}
+.overview-total{display:flex;flex-direction:column;gap:7px;padding:0 24px;border-right:1px solid #3e3f46}
+.overview-total:last-child{border-right:0}
+.overview-total>span{color:#c4c3cd;font-size:14px}
+.overview-total strong{font:650 30px/1.35 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums;color:#f8f8fa}
+.overview-total.normal strong{color:#a4dfb9}
+.overview-total.temp strong{color:#f1ce86}
+.overview-total.perm strong{color:#ffb4bb}
+.overview-total.unknown strong{color:#c0c3d0}
+.section-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:32px 0 23px}
+.section-caption h2{font-size:21px;font-weight:650;color:#f7f7f9}
+.guild-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.guild-card{--accent:#e9e9ee;--edge:#5d5d67;position:relative;min-width:0;min-height:590px;padding:36px 32px 27px;background:linear-gradient(155deg,#1d1e22,#18191c 62%);border:1px solid var(--edge);border-radius:26px;transition:border-color .18s,box-shadow .18s}
+.guild-card.coral{--accent:#ff7357;--edge:#e45a3c;border-width:2px;padding:35px 31px 26px}
+.guild-card.gold{--accent:#f3c33c;--edge:#d2a31b;border-width:2px;padding:35px 31px 26px}
+.guild-card:hover{border-color:var(--accent);box-shadow:0 16px 34px #00000025}
+.guild-card-heading{display:flex;align-items:flex-start;gap:10px}
+.guild-card-heading h2{font-size:28px;line-height:1.4;font-weight:700;color:var(--accent)}
+.guild-account-total{display:flex;align-items:baseline;gap:10px;margin:31px 0 28px;color:#d3d1db;font-size:15px}
+.guild-account-total strong{color:#f8f8fa;font:700 62px/1.15 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+.guild-open{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:12px 15px;margin:0 0 30px;border:1px solid #c1c0c9;border-radius:28px;background:none;color:#fff;font-size:15px;font-weight:600}
+.guild-open svg{width:17px;height:17px}
+.coral .guild-open{background:#c43b23;border-color:#c43b23}
+.gold .guild-open{background:#cb9100;border-color:#cb9100;color:#201a0b}
+.guild-card:hover .guild-open{background:#37383f}
+.guild-card.coral:hover .guild-open{background:#d4472d}
+.guild-card.gold:hover .guild-open{background:#a97700}
+.guild-open::after{content:"";position:absolute;inset:0;z-index:1;border-radius:26px}
+.guild-open:focus-visible{outline:none}
+.guild-open:focus-visible::after{outline:3px solid var(--accent);outline-offset:4px}
+.guild-status-bar{display:flex;height:5px;border-radius:4px;overflow:hidden;margin-bottom:18px;background:#404149}
+.guild-status-bar .normal{background:#79c797}
+.guild-status-bar .temp{background:#d8b05f}
+.guild-status-bar .perm{background:#d77985}
+.guild-status-bar .unknown{background:#777b8b}
+.guild-status-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr);gap:1px}
+.guild-status{display:grid;grid-template-columns:minmax(0,1fr) auto 16px;align-items:center;gap:13px;min-height:57px;padding:12px 2px;border:1px solid transparent;border-radius:8px;background:transparent;color:#e2e0e8;text-align:left}
+.guild-status>span{display:flex;align-items:center;gap:10px;font-size:16px;white-space:nowrap}
+.guild-status i,.status-card i{display:inline-block;width:7px;height:7px;flex-shrink:0;border-radius:50%;background:#a2a5b4}
+.guild-status.normal i,.status-card.normal i{background:#9bd9b1}
+.guild-status.temp i,.status-card.temp i{background:#e5c578}
+.guild-status.perm i,.status-card.perm i{background:#f19eaa}
+.guild-status strong{color:#f5f3fa;font:600 25px/1.3 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.guild-status>svg{width:15px;height:15px;color:#a5a2af}
+.guild-status:hover{background:#ffffff08;border-color:#ffffff28}
+.guild-card-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;margin-top:21px;padding-top:18px;border-top:1px solid #3b3b43;font-size:12px;line-height:1.8;color:#b9b6c3}
+.overview-bottom{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.overview-bottom .release-card:not(:first-child){display:none}
+.panel{background:#1a1b1f;border-color:#414249;box-shadow:0 8px 25px #0000000a}
+.panel-title{font-size:20px}
+.panel-title::before{width:4px;border-radius:3px;transform:none}
+.task-note,.form-hint,.inline-note,.release-card p{font-size:14px}
+.task-empty strong{font-size:15px}
+.task-empty p{font-size:14px}
+.group-switch{background:#1b1c20;border-color:#494850;border-radius:15px}
+.group-button{border-radius:10px;font-size:16px}
+.group-button.active{background:#472d27;color:#ffb79e;border-color:#a3614c}
+.group-button small{font-size:13px}
+.tab-button.active{color:#ffb79e}
+.tab-button>span{background:#482f28;color:#f3c2ad}
+.search-field{border-radius:12px;background:#202126}
+.search-field input{font-size:15px}
+.search-field:focus-within{border-color:#eb775b;box-shadow:0 0 0 2px #f16a501a}
+th{font-size:14px;color:#d5d2de;background:#24252a;padding-block:18px}
+td{font-size:16px;padding-block:21px;color:#e3e1e9;line-height:1.8}
+.player-name{font-size:17px;letter-spacing:.2px}
+.badge{font-size:14px;border-radius:8px}
+.badge.neutral{background:#30313b;border-color:#5a5b69;color:#d7d5e5}
+.row-actions .icon-button{border-radius:10px}
+.row-action-label{font-size:14px}
+.table-footer{font-size:14px}
+.page-button{border-radius:10px}
+.back-button{display:inline-flex;align-items:center;min-height:42px;margin-bottom:17px;padding:0;background:transparent;color:#ffc1a9;font-size:15px}
+.back-button:hover{color:#ffe2d5}
+.status-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:26px 0}
+.status-card{min-height:166px;display:flex;flex-direction:column;gap:14px;position:relative;padding:21px;border:1px solid #51505a;border-radius:18px;background:#1a1b1f;color:#d2ced9;text-align:left}
+.status-card-label{display:flex;align-items:center;gap:8px;font-size:15px;white-space:nowrap}
+.status-card strong{color:#f7f5fa;font:650 34px/1.2 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.status-card.normal strong{color:#abdfbc}
+.status-card.temp strong{color:#f3d58b}
+.status-card.perm strong{color:#ffb5c0}
+.status-card-action{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#b9b3c2;font-size:13px}
+.status-card-action svg{width:16px;height:16px;margin-left:auto}
+.status-card:hover{background:#2b2728;border-color:#b77f6c}
+.status-card.active{border:2px solid #f07b5b;background:#402c27;padding:20px}
+.status-card.normal.active{border-color:#98cfa9;background:#26372d}
+.status-card.temp.active{border-color:#dec17b;background:#3b3224}
+.status-card.perm.active{border-color:#e5a0af;background:#3b2932}
+.status-card.unknown.active{border-color:#b5b1c9;background:#302e3d}
+.status-card.active .status-card-action{color:#f5d0be}
+.detail-task{margin-top:26px}
+.detail-task .aside-content{max-width:800px}
+.form-field label,.form-field>span{font-size:15px}
+.form-field input,.form-field textarea,.form-field select{border-radius:11px;font-size:16px}
+.modal{background:#222328;border-color:#655a59;border-radius:22px}
+.modal-header{border-top:0;padding-top:28px}
+.modal-header h2{font-size:24px}
+.modal-footer{background:#1a1b20}
+.modal-intro{background:#372923;border-color:#7d5647;color:#f1d1bf;font-size:15px;border-radius:12px}
+.import-steps{font-size:14px}
+.import-steps .active{color:#ffc3aa}
+.file-picker{background:#2c2624;border-color:#ae7d65;border-radius:12px}
+.file-picker>small,.file-picker input,.import-counts span,.confirm-skip{font-size:14px}
+.import-counts>div{border-radius:12px}
+.import-id-preview span{font-size:14px}
+.import-destination{background:#3a2b24;border-color:#986a52;color:#f3d4bf}
+.import-destination strong{color:#ffe3d0}
+.change-list{font-size:15px}
+.release-card h3{font-size:16px}
+.release-meta{font-size:13px}
+.version-tag{font-size:13px;border-radius:7px}
+.log-view{font-size:14px;line-height:2}
+.log-controls,.log-controls select{font-size:14px}
+.system-metric{font-size:15px}
+.page-footer{max-width:1440px;width:100%;margin:0 auto;padding:10px 32px 32px;color:#b6b1bd;font-size:13px;flex-wrap:wrap}
+.page-footer .text-button{font-size:13px;color:#d6bbb0}
+.skip-link{background:#c64027;color:#fff}
+@media (max-width:850px){.page-heading{flex-wrap:wrap}
+.page-heading>h1{width:100%}}
+@media (max-width:1150px){.header-inner{gap:18px;padding-inline:24px}
+.header-actions{gap:8px}
+.header-updates{display:none}
+.connection{display:none}
+.nav-item{padding-inline:13px}
+main{padding-inline:24px}
+.page-footer{padding-inline:24px}
+.guild-cards{gap:18px}
+.guild-card{padding:27px 22px 22px}
+.guild-card.coral,.guild-card.gold{padding:26px 21px 21px}
+.guild-card-heading{flex-wrap:wrap}
+.overview-total{padding-inline:18px}
+.status-card{padding:18px 15px}
+.status-card.active{padding:17px 14px}}
+@media (max-width:850px){.header-inner{flex-wrap:wrap;gap:13px 16px;padding-block:16px}
+.header-actions{margin-left:auto}
+#navigation{order:3;width:100%;gap:8px}
+.nav-item{flex:1;min-width:0;min-height:45px}
+.brand-sub{font-size:13px}
+.guild-cards{grid-template-columns:minmax(0,1fr);gap:22px}
+.guild-card,.guild-card.coral,.guild-card.gold{padding:28px}
+.guild-card-heading{flex-wrap:nowrap}
+.guild-account-total{margin-block:23px}
+.guild-status-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+.guild-status{min-height:53px}
+.guild-card-footer{flex-wrap:nowrap}
+.page-heading{align-items:flex-start}
+.page-heading .actions{width:100%}
+.overview-bottom{grid-template-columns:minmax(0,1fr)}
+.status-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.overview-total{padding-inline:12px}
+.overview-total>span{font-size:13px}
+.overview-total strong{font-size:27px}
+.page-heading h1{font-size:32px}}
+@media (max-width:580px){.header-inner{padding:15px 18px 12px;gap:16px 8px}
+.brand{gap:9px;font-size:21px}
+.brand-mark{width:38px;height:38px;font-size:25px;border-radius:12px}
+.brand-sub{font-size:11px;letter-spacing:.5px}
+.header-actions{gap:0}
+.admin-button{padding:9px 13px;min-height:40px;font-size:13px}
+.admin-button svg{display:none}
+#navigation{gap:6px}
+.nav-item{padding:9px 6px;gap:6px;font-size:14px}
+.nav-item svg{width:16px;height:16px}
+.nav-count{display:none}
+main{padding:29px 18px 26px}
+.page-heading{gap:21px;margin-bottom:25px}
+.page-heading h1{font-size:29px}
+.page-heading .actions .button,.page-heading .actions .button.primary{flex:1 1 44%}
+.overview-totals{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:8px 16px}
+.overview-total{padding:15px 10px;border-right:0;border-bottom:1px solid #3e3f46}
+.overview-total:first-child{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}
+.overview-total:first-child strong{font-size:32px}
+.overview-total:nth-child(2),.overview-total:nth-child(4){border-right:1px solid #3e3f46}
+.overview-total:nth-last-child(-n/**/+2){border-bottom:0}
+.overview-total>span{font-size:14px}
+.section-caption{margin-block:28px 19px}
+.section-caption h2{font-size:21px}
+.guild-card,.guild-card.coral,.guild-card.gold{padding:27px 23px 21px}
+.guild-card-heading h2{font-size:24px}
+.guild-account-total strong{font-size:49px}
+.guild-status-grid{grid-template-columns:minmax(0,1fr);gap:1px}
+.guild-status>span{font-size:16px}
+.guild-status{min-height:53px}
+.guild-card-footer{flex-wrap:wrap}
+.status-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.status-card{padding:20px 16px}
+.status-card.active{padding:19px 15px}
+.status-card.all{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;align-items:center;gap:7px}
+.status-card.all strong{grid-column:2;grid-row:1/3}
+.status-card.all .status-card-action{justify-content:flex-start}
+.status-card-label{font-size:15px}
+.status-card-action{font-size:13px}
+.group-button{font-size:16px}
+.group-switch{margin-inline:18px}
+.group-button small{font-size:13px}
+.table-tools .search-field{width:100%}
+.table-footer{font-size:14px}
+.panel-header{padding:23px 20px}
+.panel-title{font-size:20px}
+.button,.button.small{font-size:14px}
+.modal-header h2{font-size:22px}
+.page-footer{padding:6px 18px 27px;font-size:12px;gap:8px}
+.page-footer .text-button{font-size:13px}
+.log-view{font-size:13px}}
+@media (max-width:360px){.header-inner{padding-inline:14px}
+.brand{font-size:19px}
+.brand-sub{font-size:10px}
+.brand-mark{width:34px;height:36px}
+.admin-button{font-size:12px;padding-inline:10px}
+.nav-item{font-size:13px;gap:5px}
+.nav-item svg{display:none}
+main{padding-inline:14px}
+.page-heading h1{font-size:27px}
+.guild-card,.guild-card.coral,.guild-card.gold{padding:25px 20px 20px}
+.guild-card-heading{flex-wrap:wrap}
+.guild-status>span{font-size:15px}
+.guild-card-footer{font-size:12px}
+.status-card{padding:18px 12px}
+.status-card.active{padding:17px 11px}
+.status-card-label{font-size:14px}}
+@media (max-width:850px){.guild-card{min-height:0}
+.guild-account-total strong{font-size:58px}
+.status-card.all{min-height:110px}}
+.table-tools{justify-content:flex-end;padding-top:18px}
+.table-tools .search-field{width:310px}
+#manager-table table{min-width:760px}
+/* Additional groups reuse the same cards; selectors stay usable as they grow. */
+.guild-card-heading h2{overflow-wrap:anywhere}
+.group-switch:not(.group-select){display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.group-button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.group-select{display:flex;align-items:center;gap:18px;padding:12px 18px}
+.group-select label{color:#c4bcc7;font-size:14px;white-space:nowrap}
+.group-select select{flex:1;min-width:0;min-height:46px;padding:10px 14px;border:1px solid #a3614c;border-radius:10px;background:#342622;color:#ffc1a9;font:inherit;cursor:pointer}
+.group-total{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:9px;background:#40302b;color:#ffc2ab;font-size:15px;font-variant-numeric:tabular-nums;vertical-align:middle}
+td{font-size:15px}
+.player-name{font-size:16px}
+@media(min-width:851px) and (max-width:1100px){.guild-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.section-caption .search-field{width:100%}.group-select{gap:10px;padding:10px}.group-select label{font-size:13px}.group-select select{font-size:15px}}

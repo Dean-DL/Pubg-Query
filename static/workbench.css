@@ -1,0 +1,216 @@
+:root {
+  --bg: #111722;
+  --surface: #18212f;
+  --surface-raised: #202b3b;
+  --ink: #f1f5fb;
+  --muted: #aebdd0;
+  --line: #303f53;
+  --lime: #f5ab55;
+  --green: #f5ab55;
+  --green-soft: #382b21;
+  --radius: 15px;
+}
+
+[hidden] { display: none !important; }
+
+body {
+  background: radial-gradient(ellipse 920px 480px at 85% 0, #25405a59, transparent 68%), var(--bg);
+  color: var(--ink);
+}
+
+.site-header {
+  background: #141d2a;
+  border-color: var(--line);
+  box-shadow: none;
+}
+
+.header-inner { min-height: 72px; gap: 24px; }
+.brand { font-size: 20px; }
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: #f5ab55;
+  color: #141a24;
+}
+.brand-sub { margin-top: 4px; color: #aebdd0; letter-spacing: .04em; }
+.portal-nav { display: flex; gap: 5px; }
+.nav-item { min-height: 40px; padding: 7px 13px; border-radius: 9px; color: #becadd; }
+.nav-item.active { color: #ffcb8d; background: #3a2d23; border-color: #775330; }
+.nav-item:hover:not(.active) { background: #243245; }
+.local-session {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c6e8d8;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.local-session::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #74d4a0; }
+
+.page-heading { margin-bottom: 26px; }
+.page-heading h1 { color: var(--ink); font-size: clamp(27px, 3.8vw, 38px); letter-spacing: -.015em; }
+.panel, .modal, .overview-totals {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: 0 12px 30px #080d151c;
+}
+.modal-header, .modal-footer, .table-footer, .table-tabs { border-color: var(--line); }
+.modal-header, .modal-footer { background: #18212f; }
+.modal::backdrop { background: #080d16bc; }
+.button, .admin-button {
+  min-height: 42px;
+  border-radius: 10px;
+  background: var(--surface-raised);
+  border-color: #43536b;
+  color: #ebf1fb;
+}
+.button:hover, .admin-button:hover { background: #2e3d52; border-color: #7086a0; }
+.button.primary, .feature-ledger .feature-enter {
+  background: #f5ab55;
+  border-color: #f5ab55;
+  color: #1b202a;
+}
+.button.primary:hover, .feature-ledger .feature-enter:hover { background: #ffc477; border-color: #ffc477; }
+.text-button { color: #ffbf76; }
+.text-button:hover { color: #ffd4a4; }
+
+.portal-main { padding-top: clamp(34px, 8vw, 100px); max-width: 1220px; }
+.portal-hero { margin-bottom: clamp(26px, 5vw, 52px); }
+.portal-hero h1 { font-size: clamp(38px, 7vw, 72px); line-height: 1.18; letter-spacing: -.045em; }
+.portal-hero p { margin-top: 16px; color: var(--muted); font-size: 17px; }
+.feature-grid { gap: 20px; }
+.feature-card {
+  min-height: 276px;
+  padding: clamp(24px, 4vw, 38px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(150deg, #23354b, #18212f 58%);
+}
+.feature-ledger { background: linear-gradient(150deg, #403022, #18212f 60%); border-color: #6e533c; }
+.feature-card:hover { border-color: #6d8dad; }
+.feature-ledger:hover { border-color: #deaa6e; }
+.feature-card .feature-icon { margin: 0; width: 36px; height: 36px; color: #9dc2ec; }
+.feature-ledger .feature-icon { color: #ffbe79; }
+.feature-card h2 { margin: 16px 0 5px; font-size: 25px; }
+.feature-card p { margin-bottom: 25px; color: #b9c7d8; font-size: 15px; }
+.feature-card .feature-enter { width: auto; gap: 22px; min-height: 44px; }
+
+.overview-total { border-color: var(--line); }
+.guild-card, .guild-card.coral, .guild-card.gold {
+  min-height: 0;
+  padding: 24px;
+  border-width: 1px;
+  border-color: var(--line);
+  border-top-color: var(--edge);
+  border-radius: 16px;
+  background: var(--surface);
+}
+.guild-card.coral { --accent: #ffbc84; --edge: #b8754e; }
+.guild-card.gold { --accent: #fbe18a; --edge: #a89051; }
+.guild-card-heading h2 { font-size: 23px; }
+.guild-account-total { margin: 18px 0; }
+.guild-account-total strong { font-size: 44px; }
+.guild-open, .coral .guild-open, .gold .guild-open {
+  min-height: 43px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  color: var(--ink);
+  border-color: #465972;
+  background: var(--surface-raised);
+}
+.guild-card:hover .guild-open, .guild-card.coral:hover .guild-open, .guild-card.gold:hover .guild-open { background: #2b3d53; }
+.guild-open::after { border-radius: 16px; }
+.guild-status { padding-block: 7px; min-height: 42px; }
+.guild-status > span { font-size: 14px; }
+.guild-status strong { font-size: 19px; }
+.guild-card-footer { border-color: var(--line); }
+
+.ledger-scope-note, .ledger-login, .ledger-owner, .ledger-filters label, .ledger-view-tabs button { color: var(--muted); }
+.ledger-stat {
+  min-height: 104px;
+  padding: 16px;
+  gap: 9px;
+  border-color: var(--line);
+  border-radius: 13px;
+  background: var(--surface);
+  color: #d6e0ed;
+}
+.ledger-stat:hover { border-color: #617590; }
+.ledger-stat.active { padding: 16px; border: 1px solid #b1814f; background: #342b25; }
+.ledger-filters { padding: 16px 22px; }
+.ledger-filters select, .search-field, .form-field :is(input, textarea, select) {
+  background: #111a28;
+  border-color: #40516a;
+  color: var(--ink);
+}
+.ledger-view-tabs { padding-top: 12px; border-color: var(--line); }
+.ledger-view-tabs .active { color: #ffc889; border-color: #f5ab55; }
+.ledger-table { min-width: 960px; }
+th { background: #202c3e; color: #dce6f3; }
+td { border-color: #2a384b; }
+tbody tr:hover { background-color: #27394c80; }
+.ledger-table td { padding: 16px; }
+.ledger-asset-summary { background: #111a28; border-color: var(--line); }
+.ledger-asset-summary strong { color: #ffd197; }
+.ledger-sync-bar { background: #162735; border-color: #355167; color: #d9e7f1; }
+.launch-shell { display: grid; align-items: center; min-height: 100dvh; }
+.launch-panel { width: min(100%, 440px); margin: auto; padding: 28px; }
+.launch-panel h1 { margin: 14px 0 8px; }
+.launch-panel p { color: var(--muted); }
+.workbench-more { position: relative; }
+.workbench-more summary { cursor: pointer; }
+.workbench-more > div {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 6px);
+  right: 0;
+  display: grid;
+  gap: 5px;
+  min-width: 132px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 10px 24px #0a0f197a;
+}
+.workbench-log { overflow: auto; max-height: 56vh; white-space: pre-wrap; overflow-wrap: anywhere; }
+.account-status-select, .status-option input {
+  max-width: 100%;
+  color: var(--ink);
+  background: #111a28;
+  border: 1px solid #40516a;
+  border-radius: 9px;
+  padding: 8px 10px;
+}
+.account-status-select { width: min(100%, 150px); }
+.account-asset {
+  display: -webkit-box;
+  max-width: 235px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.status-option { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.status-option input { flex: 1; min-width: 0; }
+.official-fields { display: flex; gap: 12px 28px; flex-wrap: wrap; color: var(--muted); }
+.official-fields strong { margin-left: 5px; color: var(--ink); }
+.account-readonly { border: 0; margin: 0; padding: 0; min-width: 0; }
+
+@media (max-width: 850px) {
+  .portal-nav { flex-wrap: wrap; }
+  .feature-grid { gap: 14px; }
+}
+
+@media (max-width: 580px) {
+  .header-inner { gap: 10px; }
+  .portal-nav { flex-basis: 100%; }
+  .portal-main { padding-top: 28px; }
+  .feature-card { min-height: 235px; }
+  .ledger-stat, .ledger-stat.active { min-height: 92px; padding: 13px; }
+  .ledger-table { min-width: 0; }
+  .ledger-table td { padding: 11px 0; border-color: var(--line); }
+  .ledger-filters { padding: 14px; }
+}

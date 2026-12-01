@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111722">
+  <meta name="description" content="账号分组与封禁状态总览，支持管理员新建分组、导入名单和定时检测。">
+  <title>PUBG 批量封禁检测</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23ce4026'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-size='26' font-family='sans-serif' font-weight='bold' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css?v=2.6.0">
+  <link rel="stylesheet" href="/theme.css?v=2.6.0">
+  <link rel="stylesheet" href="/workbench.css?v=2.8.0">
+  <script src="/app.js?v=2.8.0" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="返回功能首页" title="功能首页"><span class="brand-mark">P</span><span>PUBG<span class="brand-sub">批量封禁检测</span></span></a>
+        <nav id="navigation" aria-label="主导航"></nav>
+        <div class="header-actions">
+          <span class="connection" id="connection"><span class="live-dot"></span>正在连接</span>
+          <button class="icon-button header-updates" data-action="navigate" data-page="logs" aria-label="查看更新记录" title="更新记录"><span id="update-icon"></span><i class="notification-dot"></i></button>
+          <span class="local-session" id="local-session" hidden>本机管理</span>
+          <button class="admin-button" data-action="auth" id="admin-button"></button>
+        </div>
+      </div>
+    </header>
+    <div class="main-shell">
+      <main id="main" tabindex="-1">
+        <span class="sr-only" id="breadcrumb-current" aria-live="polite">分组总览</span>
+        <div id="workspace"><div class="initial-loading"><span class="spinner"></span>正在加载分组数据…</div></div>
+      </main>
+      <footer class="page-footer"><span>PUBG · 批量检测</span><button class="text-button" data-action="navigate" data-page="logs">查看更新记录 ↗</button></footer>
+    </div>
+  </div>
+  <dialog id="modal" class="modal" aria-labelledby="modal-title"></dialog>
+  <div class="toast-container" id="toasts" role="status" aria-live="polite" aria-atomic="false"></div>
+  <noscript><div class="noscript-message">请启用 JavaScript 以查看分组数据和管理游戏 ID。</div></noscript>
+</body>
+</html>

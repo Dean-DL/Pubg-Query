@@ -1,0 +1,9 @@
+fastapi>=0.115.0
+# Production uses one worker without reload or WebSockets; avoid optional native extensions.
+uvicorn>=0.30.0
+aiohttp>=3.10.0
+pyyaml>=6.0.2
+pydantic>=2.9.0
+cachetools>=5.3.2
+psutil>=5.9.6
+cryptography>=43.0

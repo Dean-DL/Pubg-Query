@@ -1,0 +1,17 @@
+# Public reference only. Use tools/init_project.py to create private configuration.
+# Do not overwrite existing config/config.yaml with this example.
+admin_password: '012424'
+scheduler:
+  enable_auto_task: true
+  interval_hours: 2
+  task_gap_seconds: 0
+ledger:
+  enable_auto_sync: true
+  sync_interval_hours: 2
+detection:
+  requests_per_minute: 10
+  min_request_interval: 6.1
+  rate_limit_safety_margin: 0.1
+  api_timeout: 15
+  ban_check_times: 3
+  batch_size: 10
